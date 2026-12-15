@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DJI Unchained VOC</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="display_mode">Display: %1$s</string>
+    <string name="source_aspect">Aspect: %1$s</string>
+    <string name="auto_reconnect">Auto reconnect: %1$s</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="recover_now">Recover now</string>
+    <string name="export_diagnostics">Export diagnostics</string>
+    <string name="start_recording">Start recording</string>
+    <string name="stop_recording">Stop recording</string>
+    <string name="keep_awake">Keep awake: %1$s</string>
+    <string name="original_container">Original format: %1$s</string>
+    <string name="instant_replay">Instant replay: %1$s</string>
+    <string name="replay_window">Replay window: %1$d s</string>
+    <string name="save_replay">Save replay</string>
+    <string name="saving_replay">Saving replay…</string>
+    <string name="advanced_settings">Advanced settings</string>
+    <string name="hide_advanced">Hide advanced</string>
+</resources>
